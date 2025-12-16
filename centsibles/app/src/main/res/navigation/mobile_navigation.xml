@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.centsible.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_budget"
+        android:name="com.example.centsible.ui.budget.BudgetFragment"
+        android:label="@string/title_budget"
+        tools:layout="@layout/fragment_budget" />
+
+    <fragment
+        android:id="@+id/navigation_expense"
+        android:name="com.example.centsible.ui.expense.AddExpenseFragment"
+        android:label="Add Expense"
+        tools:layout="@layout/fragment_add_expense">
+
+        <action
+            android:id="@+id/action_addExpenseFragment_to_reportFragment"
+            app:destination="@id/navigation_reportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_reportFragment"
+        android:name="com.example.centsible.ui.expense.ReportFragment"
+        android:label="Report"
+        tools:layout="@layout/fragment_report">
+
+
+        <action
+            android:id="@+id/action_reportFragment_to_addExpenseFragment"
+            app:destination="@id/navigation_expense" />
+    </fragment>
+
+
+
+    <fragment
+        android:id="@+id/navigation_analytics"
+        android:name="com.example.centsible.ui.analytics.AnalyticsFragment"
+        android:label="@string/title_analytics"
+        tools:layout="@layout/fragment_analytics" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.centsible.ui.settings.SettingsFragment"
+        android:label="@string/title_setting"
+        tools:layout="@layout/fragment_settings" />
+
+
+</navigation>

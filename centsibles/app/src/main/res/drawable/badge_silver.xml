@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Background shine -->
+    <path
+        android:fillColor="#808080"
+        android:fillAlpha="0.5"
+        android:pathData="M12,2l2.09,6.41L22,9.24l-5.64,4.73L18.18,21 12,17.27 5.82,21l1.64,-7.03L2,9.24l7.91,-0.83L12,2z" />
+
+    <!-- Core medal look -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M12,17.27L18.18,21l-1.64,-7.03L22,9.24l-7.19,-0.61L12,2 9.19,8.63 2,9.24l5.46,4.73L5.82,21z" />
+
+    <!-- Highlight -->
+    <path
+        android:fillColor="#858585"
+        android:fillAlpha="0.3"
+        android:pathData="M12,2l2.09,6.41L22,9.24l-5.64,4.73L18.18,21 12,17.27z" />
+
+
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.15"
+        android:pathData="M12,17.27L5.82,21l1.64,-7.03L2,9.24l7.19,-0.61z" />
+
+</vector>

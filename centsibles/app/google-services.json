@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15182004543",
+    "project_id": "centsible-app-43dd1",
+    "storage_bucket": "centsible-app-43dd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15182004543:android:9e94f1af5f9887d460938a",
+        "android_client_info": {
+          "package_name": "com.example.centsible"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_YHeKLB37TL1FD0zHpSMZ8EfAyWiIVRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
